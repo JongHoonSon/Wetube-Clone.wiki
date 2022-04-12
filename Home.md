@@ -8,7 +8,7 @@ Welcome to the Wetube-Clone wiki!
 
 <br>
 
-## **[로컬]**
+## **로컬**
 
 <br>
 
@@ -46,7 +46,7 @@ Welcome to the Wetube-Clone wiki!
 
 <br>
 
-## **[Heroku]**
+## **Heroku**
 
 <br>
 
@@ -76,7 +76,7 @@ Heroku가 `package.json`의 `build` 명령어(내용 : `npm run build:server && 
 
 <br>
 
-## [server.js]
+## - [server.js]
 
 <br>
 
@@ -176,7 +176,7 @@ app.use("/api", apiRouter);
 <br>
 <br>
 
-## [middlewares.js]
+## - [middlewares.js]
 
 <br>
 
